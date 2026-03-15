@@ -1,6 +1,6 @@
 
 import './App.css'
-    import LumaBrainsDemo from '../components/lumabrainsdemo'
+    import LumaBrainsDemo from '../components/Lumabrainsdemo'
 
 function App() {
 
